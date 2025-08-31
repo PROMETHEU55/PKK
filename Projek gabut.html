@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog Game</title>
+  <link rel="stylesheet" href="Pilok pilok.css">
+  <script src="sistem.js" defer></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="min-h-screen relative">
+
+  <div class="shooting-star" style="top: 20%; left: 10%; animation-delay: 0s;"></div>
+  <div class="shooting-star" style="top: 40%; left: 30%; animation-delay: 1.5s;"></div>
+  <div class="shooting-star" style="top: 60%; left: 50%; animation-delay: 3s;"></div>
+  <div class="shooting-star" style="top: 80%; left: 70%; animation-delay: 4.5s;"></div>
+
+  <nav class="nav fixed top-0 left-0 w-full z-50 py-3">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="flex items-center justify-between">
+    
+        <div class="logo flex items-center">
+          <a href="#" class="flex items-center space-x-3 group">
+            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/cf8cad51-2e12-422e-bbd9-9f384e1875bb.png" alt="Bulan sabit dengan latar belakang biru langit malam dan bintang-bintang kecil" width="70" height="70" class="logo-img">
+            <span class="text-white font-bold text-2xl hidden md:block group-hover:text-yellow-300 transition-colors duration-300">
+              StarGaming
+            </span>
+          </a>
+        </div>
+        
+        <div class="hamburger md:hidden">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        
+        <div class="menu hidden md:flex">
+          <ul class="flex space-x-2">
+            <li>
+              <a href="#PC" class="menu-link text-white flex items-center">
+                <i class="fas fa-desktop platform-icon"></i>
+                <span class="font-medium">PC</span>
+              </a>
+            </li>
+            <li>
+              <a href="#Nintendo" class="menu-link text-white flex items-center">
+                <i class="fas fa-gamepad platform-icon"></i>
+                <span class="font-medium">Nintendo</span>
+              </a>
+            </li>
+            <li>
+              <a href="#Playstation" class="menu-link text-white flex items-center">
+                <i class="fab fa-playstation platform-icon"></i>
+                <span class="font-medium">Playstation</span>
+              </a>
+            </li>
+            <li>
+              <a href="#Xbox" class="menu-link text-white flex items-center">
+                <i class="fab fa-xbox platform-icon"></i>
+                <span class="font-medium">Xbox</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="menu md:hidden">
+        <ul class="space-y-3">
+          <li>
+            <a href="#PC" class="menu-link text-white flex items-center justify-center">
+              <i class="fas fa-desktop platform-icon"></i>
+              <span class="font-medium">PC Gaming</span>
+            </a>
+          </li>
+          <li>
+            <a href="#Nintendo" class="menu-link text-white flex items-center justify-center">
+              <i class="fas fa-gamepad platform-icon"></i>
+              <span class="font-medium">Nintendo</span>
+            </a>
+          </li>
+          <li>
+            <a href="#Playstation" class="menu-link text-white flex items-center justify-center">
+              <i class="fab fa-playstation platform-icon"></i>
+              <span class="font-medium">Playstation</span>
+            </a>
+          </li>
+          <li>
+            <a href="#Xbox" class="menu-link text-white flex items-center justify-center">
+              <i class="fab fa-xbox platform-icon"></i>
+              <span class="font-medium">Xbox</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  
+  <div class="slider-container">
+    <button class="nav-btn prev">&#10094;</button>
+    <div class="slider" id="slider">
+      <div class="slide" style="background-image: url('picture/bg 1.png');">
+        <div class="slide-content">
+          <h2>Street Fighter 6</h2>
+          <p>Now Available - 25% Off</p>
+        </div>
+      </div>
+      <div class="slide" style="background-image: url('https://cdn.cloudflare.steamstatic.com/steam/apps/570/header.jpg');">
+        <div class="slide-content">
+          <h2>Dota 2</h2>
+          <p>Play for Free</p>
+        </div>
+      </div>
+      <div class="slide" style="background-image: url('picture/share.png');">
+        <div class="slide-content">
+          <h2>GTA 5</h2>
+          <p>Special Discount Today</p>
+        </div>
+      </div>
+    </div>
+    <button class="nav-btn next">&#10095;</button>
+  </div>
+
+ 
+  <main class="catalog-section">
+
+  
+    <div class="category-title" id="PC">PC</div>
+    <div class="catalog-row gray">
+      <button class="nav-button left" onclick="scrollLeftCatalog(this)">❮</button>
+      <div class="catalog-container">
+        <div class="catalog-item">
+          <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1446780/header.jpg" alt="Monster Hunter Rise">
+          <div class="catalog-info">
+            <h3><a href="checkout.html">Monster Hunter Rise</a></h3>
+            <p>Steam - SEA</p>
+            <p class="price">Rp20.000</p>
+          </div>
+        </div>
+        <div class="catalog-item">
+          <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1196590/header.jpg" alt="Resident Evil Village">
+          <div class="catalog-info">
+            <h3><a href="checkout.html">RE: Village</a></h3>
+            <p>Steam - Global</p>
+            <p class="price">Rp20.000</p>
+          </div>
+        </div>
+        <div class="catalog-item">
+          <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/271590/header.jpg" alt="GTA V">
+          <div class="catalog-info">
+            <h3><a href="checkout.html">GTA V</a></h3>
+            <p>Steam - Global</p>
+            <p class="price">Rp15.000</p>
+          </div>
+        </div>
+      </div>
+      <button class="nav-button right" onclick="scrollRightCatalog(this)">❯</button>
+    </div>
+
+    <div class="category-title" id="Nintendo">Nintendo</div>
+    <div class="catalog-row white">
+      <button class="nav-button left" onclick="scrollLeftCatalog(this)">❮</button>
+      <div class="catalog-container">
+        <div class="catalog-item">
+          <img src="https://m.media-amazon.com/images/I/81pW8oFDlLL.jpg" alt="Zelda TOTK">
+          <div class="catalog-info">
+            <h3><a href="checkout.html">Zelda: TOTK</a></h3>
+            <p>Nintendo Switch</p>
+            <p class="price">Rp700.000</p>
+          </div>
+        </div>
+        <div class="catalog-item">
+          <img src="https://m.media-amazon.com/images/I/71Qx5ZPEvoL.jpg" alt="Mario Kart 8">
+          <div class="catalog-info">
+            <h3><a href="checkout.html">Mario Kart 8</a></h3>
+            <p>Switch - Karting</p>
+            <p class="price">Rp589.000</p>
+          </div>
+        </div>
+      </div>
+      <button class="nav-button right" onclick="scrollRightCatalog(this)">❯</button>
+    </div>
+
+    <div class="category-title" id="Playstation">Playstation</div>
+    <div class="catalog-row gray">
+      <button class="nav-button left" onclick="scrollLeftCatalog(this)">❮</button>
+      <div class="catalog-container">
+        <div class="catalog-item">
+          <img src="https://image.api.playstation.com/vulcan/ap/rnd/202010/2922/HhKgBpyOdrHsnFv7Inl1aNfW.png" alt="Spider-Man Miles Morales">
+          <div class="catalog-info">
+            <h3><a href="checkout.html">Spider-Man Miles</a></h3>
+            <p>PS4 / PS5</p>
+            <p class="price">Rp40.000</p>
+          </div>
+        </div>
+        <div class="catalog-item">
+          <img src="https://image.api.playstation.com/vulcan/img/cfn/11307Giz7eRbtMXt6O1OiBlm7XqFZgiLLVpPy7ePPw6DLtgyEXvPo1nI4UX9F2vFmvJCVTnZ07O7DF-Qv2yUqD0z9ZqylKhK.png" alt="God of War Ragnarok">
+          <div class="catalog-info">
+            <h3><a href="checkout.html">God of War: Ragnarok</a></h3>
+            <p>PS5</p>
+            <p class="price">Rp20.000</p>
+          </div>
+        </div>
+        <div class="catalog-item">
+          <img src="picture/capsule_616x353.jpg" alt="EA Sports FC 25">
+          <div class="catalog-info">
+            <h3><a href="checkout.html">EA Sports FC 25</a></h3>
+            <p>PS5</p>
+            <p class="price">Rp20.000</p>
+          </div>
+        </div>
+      </div>
+      <button class="nav-button right" onclick="scrollRightCatalog(this)">❯</button>
+    </div>
+
+    <div class="category-title" id="Xbox">Xbox</div>
+    <div class="catalog-row white">
+      <button class="nav-button left" onclick="scrollLeftCatalog(this)">❮</button>
+      <div class="catalog-container">
+        <div class="catalog-item">
+          <img src="picture/Halo_Infinite.png" alt="Halo Infinite">
+          <div class="catalog-info">
+            <h3><a href="checkout.html">Halo Infinite</a></h3>
+            <p>Xbox Series X</p>
+            <p class="price">Rp489.000</p>
+          </div>
+        </div>
+        <div class="catalog-item">
+          <img src="picture/small_FH_5_Evergreen_Key_Art_Horizontal_9600x5400_RGB_2_adfcd010d0 (1).jpg" alt="Forza Horizon 5">
+          <div class="catalog-info">
+            <h3><a href="checkout.html">Forza Horizon 5</a></h3>
+            <p>Xbox One / X</p>
+            <p class="price">Rp540.000</p>
+          </div>
+        </div>
+      </div>
+      <button class="nav-button right" onclick="scrollRightCatalog(this)">❯</button>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="floating-particles" id="particles"></div>
+    <div class="footer-container">
+      <div class="footer-section">
+        <h3 class="footer-heading">Tentang Kami</h3>
+        <p class="text-gray-400 mb-4">Kami adalah penyedia platform beli game yang murah, aman, terpercaya dan tentunya ramah kantong.</p>
+        <div class="flex items-center space-x-2">
+          <div class="w-3 h-3 bg-green-400 rounded-full animate-pulse"></div>
+          <span class="text-sm text-green-400">Online sekarang</span>
+        </div>
+      </div>
+      <div class="footer-section">
+        <h3 class="footer-heading">Tautan Cepat</h3>
+        <ul class="footer-links">
+          <li><a href="#">Beranda</a></li>
+          <li><a href="#">Layanan</a></li>
+          <li><a href="#">Portfolio</a></li>
+          <li><a href="#">Tentang</a></li>
+          <li><a href="#">Kontak</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3 class="footer-heading">Kontak Kami</h3>
+        <div class="contact-info">
+          <p>📧 ytta@gmail.com</p>
+          <p>📞 +62 812 3456 7890</p>
+          <p>📍 Jl.teuku umar menteng jakarta pusat</p>
+        </div>
+        <div class="social-links">
+          <div class="social-icon">📘</div>
+          <div class="social-icon">📷</div>
+          <div class="social-icon">🐦</div>
+          <div class="social-icon">💼</div>
+        </div>
+      </div>
+      <div class="footer-section">
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 Perusahaan Teknologi. All rights reserved.</p>
+    </div>
+    <div class="back-to-top" id="backToTop">
+      ↑
+    </div>
+  </footer>
+</body>
+</html>
